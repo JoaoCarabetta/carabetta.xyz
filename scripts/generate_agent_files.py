@@ -554,10 +554,12 @@ def generate_robots() -> str:
         "Allow: /",
         "Disallow: /transparencia/",
         "Disallow: /dotsbr/data/tiles/",
+        "Disallow: /livingrio/api/",
+        "Disallow: /livingrio/city/",
         "",
     ]
     for bot in bots:
-        lines.extend([f"User-agent: {bot}", "Allow: /", "Disallow: /transparencia/", "Disallow: /dotsbr/data/tiles/", ""])
+        lines.extend([f"User-agent: {bot}", "Allow: /", "Disallow: /transparencia/", "Disallow: /dotsbr/data/tiles/", "Disallow: /livingrio/api/", "Disallow: /livingrio/city/", ""])
     lines.append(f"Sitemap: {ORIGIN}/sitemap.xml")
     lines.append("")
     return "\n".join(lines)

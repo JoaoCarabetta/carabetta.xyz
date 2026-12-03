@@ -2,40 +2,56 @@ User-agent: *
 Allow: /
 Disallow: /transparencia/
 Disallow: /dotsbr/data/tiles/
+Disallow: /livingrio/api/
+Disallow: /livingrio/city/
 
 User-agent: GPTBot
 Allow: /
 Disallow: /transparencia/
 Disallow: /dotsbr/data/tiles/
+Disallow: /livingrio/api/
+Disallow: /livingrio/city/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /transparencia/
 Disallow: /dotsbr/data/tiles/
+Disallow: /livingrio/api/
+Disallow: /livingrio/city/
 
 User-agent: Claude-User
 Allow: /
 Disallow: /transparencia/
 Disallow: /dotsbr/data/tiles/
+Disallow: /livingrio/api/
+Disallow: /livingrio/city/
 
 User-agent: CCBot
 Allow: /
 Disallow: /transparencia/
 Disallow: /dotsbr/data/tiles/
+Disallow: /livingrio/api/
+Disallow: /livingrio/city/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /transparencia/
 Disallow: /dotsbr/data/tiles/
+Disallow: /livingrio/api/
+Disallow: /livingrio/city/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /transparencia/
 Disallow: /dotsbr/data/tiles/
+Disallow: /livingrio/api/
+Disallow: /livingrio/city/
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /transparencia/
 Disallow: /dotsbr/data/tiles/
+Disallow: /livingrio/api/
+Disallow: /livingrio/city/
 
 Sitemap: https://carabetta.xyz/sitemap.xml

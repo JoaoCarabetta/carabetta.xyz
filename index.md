@@ -58,6 +58,16 @@ Each timeline entry links out to the original paper, launch note, repository, or
 
 2011 → today — everything, in order
 
+### Living Rio — a live 3D miniature of the city
+
+- Date: 2026-12
+- Type: dataviz
+
+rio in the browser, in real time — buses and BRTs from the city's GPS feed, ships in the bay and planes on approach move where they really are, under the real sun, cloud and rain, over 3.4 million buildings from the IPP survey and LiDAR terrain. a fork of Living Boston, rebuilt on rio's open data.
+
+- [living rio](/livingrio/) — live
+- [github](https://github.com/JoaoCarabetta/livingrio) — open source
+
 ### Onde o Brasil mora — race and income, Census 2022
 
 - Date: 2026-09

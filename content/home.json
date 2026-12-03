@@ -85,6 +85,48 @@
   },
   "TIMELINE": [
     {
+      "id": "dv-livingrio",
+      "date": "2026-12",
+      "sort": "2026-12-03",
+      "type": "dataviz",
+      "themes": [
+        "city",
+        "data"
+      ],
+      "title": {
+        "en": "Living Rio — a live 3D miniature of the city",
+        "pt": "Living Rio — uma miniatura 3D do Rio, ao vivo"
+      },
+      "blurb": {
+        "en": "rio in the browser, in real time — buses and BRTs from the city's GPS feed, ships in the bay and planes on approach move where they really are, under the real sun, cloud and rain, over 3.4 million buildings from the IPP survey and LiDAR terrain. a fork of Living Boston, rebuilt on rio's open data.",
+        "pt": "o Rio no navegador, em tempo real — ônibus e BRTs do GPS da prefeitura, navios na baía e aviões em aproximação andam onde de fato estão, sob o sol, as nuvens e a chuva de verdade, sobre 3,4 milhões de edificações do levantamento do IPP e o relevo do LiDAR. um fork do Living Boston, refeito com os dados abertos do Rio."
+      },
+      "links": [
+        {
+          "href": "/livingrio/",
+          "label": {
+            "en": "living rio",
+            "pt": "living rio"
+          },
+          "what": {
+            "en": "live",
+            "pt": "ao vivo"
+          }
+        },
+        {
+          "href": "https://github.com/JoaoCarabetta/livingrio",
+          "label": {
+            "en": "github",
+            "pt": "github"
+          },
+          "what": {
+            "en": "open source",
+            "pt": "código aberto"
+          }
+        }
+      ]
+    },
+    {
       "id": "dv-brazildots",
       "date": "2026-09",
       "sort": "2026-09-01",

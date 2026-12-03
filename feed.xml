@@ -6,6 +6,13 @@
     <description>physicist by training; builds public data infrastructure in Brazil — open datasets, city platforms, and the tools between them.</description>
     <language>en</language>
     <item>
+      <title>Living Rio — a live 3D miniature of the city</title>
+      <link>https://carabetta.xyz/livingrio/</link>
+      <guid isPermaLink="false">dv-livingrio</guid>
+      <pubDate>2026-12</pubDate>
+      <description>rio in the browser, in real time — buses and BRTs from the city&#x27;s GPS feed, ships in the bay and planes on approach move where they really are, under the real sun, cloud and rain, over 3.4 million buildings from the IPP survey and LiDAR terrain. a fork of Living Boston, rebuilt on rio&#x27;s open data.</description>
+    </item>
+    <item>
       <title>Onde o Brasil mora — race and income, Census 2022</title>
       <link>https://carabetta.xyz/dotsbr/</link>
       <guid isPermaLink="false">dv-brazildots</guid>
@@ -137,13 +144,6 @@
       <guid isPermaLink="false">unu-ebook</guid>
       <pubDate>2024-05</pubDate>
       <description>co-authored chapter in the UNU ebook on public-sector data governance — wrote as Rio&#x27;s chief data officer and Base dos Dados co-founder.</description>
-    </item>
-    <item>
-      <title>obras &amp; CEP — where the city invests</title>
-      <link>https://viz.dados.rio/#/obras</link>
-      <guid isPermaLink="false">dv-obras-cep</guid>
-      <pubDate>2024</pubDate>
-      <description>two especiais: infrastructure prioritized for the North and West Zones, and CEP — the street-level program against violence.</description>
     </item>
   </channel>
 </rss>
